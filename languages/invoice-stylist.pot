@@ -1,0 +1,291 @@
+# Copyright (C) 2026 Farid Haghgooyan
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Invoice Stylist for WooCommerce 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-invoice-stylist\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-16T23:58:51+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: invoice-stylist\n"
+
+#. Plugin Name of the plugin
+#: invoice-stylist.php
+msgid "Invoice Stylist for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: invoice-stylist.php
+msgid "https://github.com/faridhaghgooyan/woo-invoice-stylist"
+msgstr ""
+
+#. Description of the plugin
+#: invoice-stylist.php
+msgid "Turns the WooCommerce order page into a clean, branded invoice that customers and shop managers can print or save as PDF."
+msgstr ""
+
+#. Author of the plugin
+#: invoice-stylist.php
+msgid "Farid Haghgooyan"
+msgstr ""
+
+#. Author URI of the plugin
+#: invoice-stylist.php
+msgid "https://github.com/faridhaghgooyan"
+msgstr ""
+
+#: includes/Admin/class-order-invoice.php:88
+#: includes/class-invoice.php:68
+msgid "Invoice"
+msgstr ""
+
+#: includes/Admin/class-order-invoice.php:105
+msgid "Save the order to create its invoice."
+msgstr ""
+
+#: includes/Admin/class-order-invoice.php:112
+msgid "Open printable invoice"
+msgstr ""
+
+#: includes/Admin/class-order-invoice.php:125
+msgid "You are not allowed to view this invoice."
+msgstr ""
+
+#: includes/Admin/class-order-invoice.php:131
+msgid "Order not found."
+msgstr ""
+
+#. translators: %s: Order number.
+#: includes/Admin/class-order-invoice.php:148
+#, php-format
+msgid "Invoice %s"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:67
+#: includes/Admin/class-settings-page.php:68
+msgid "Invoice Stylist"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:104
+#: includes/Admin/class-settings-page.php:379
+msgid "Choose image"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:105
+msgid "Use this image"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:127
+msgid "Design"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:130
+msgid "Store details"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:134
+msgid "Customer details"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:136
+#: includes/Admin/class-settings-page.php:250
+msgid "Template"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:137
+msgid "Accent color"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:138
+msgid "On the customer order page"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:141
+#: includes/Admin/class-settings-page.php:318
+msgid "Options"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:146
+msgid "Logo"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:147
+msgid "Store name"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:148
+#: includes/class-settings.php:64
+#: includes/class-settings.php:79
+msgid "Address"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:149
+#: includes/class-invoice.php:81
+#: includes/class-settings.php:66
+#: includes/class-settings.php:80
+msgid "Phone"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:152
+#: includes/class-invoice.php:82
+#: includes/class-settings.php:65
+msgid "Email"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:162
+#: includes/class-invoice.php:83
+msgid "Website"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:170
+msgid "Signature or stamp"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:173
+msgid "Footer note"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:176
+msgid "For example your VAT number, bank details or a thank-you message."
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:179
+msgid "Billing details"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:180
+msgid "Shipping details"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:215
+msgid "Customers see the invoice on My Account > Orders > View. Shop managers can print it from the order screen."
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:218
+msgid "Preview with the latest order"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:238
+msgid "Leave a field empty to use your WooCommerce store settings, shown as the placeholder."
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:292
+msgid "Replace the order details with the invoice"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:293
+msgid "Show the invoice below the order details"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:294
+msgid "Do not show the invoice to customers"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:312
+msgid "Show a \"Print or save as PDF\" button"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:313
+msgid "Show the payment method"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:314
+msgid "Show the customer's order note"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:380
+msgid "Remove"
+msgstr ""
+
+#: includes/Admin/class-settings-page.php:382
+msgid "If empty, your theme's site logo is used."
+msgstr ""
+
+#. translators: 1: Order number, 2: Store name.
+#: includes/class-invoice.php:48
+#, php-format
+msgid "Invoice %1$s - %2$s"
+msgstr ""
+
+#: includes/class-invoice.php:69
+msgid "Invoice no."
+msgstr ""
+
+#: includes/class-invoice.php:70
+msgid "Date"
+msgstr ""
+
+#: includes/class-invoice.php:71
+msgid "Bill to"
+msgstr ""
+
+#: includes/class-invoice.php:72
+msgid "Ship to"
+msgstr ""
+
+#: includes/class-invoice.php:73
+msgid "Item"
+msgstr ""
+
+#: includes/class-invoice.php:74
+msgid "Qty"
+msgstr ""
+
+#: includes/class-invoice.php:75
+msgid "Unit price"
+msgstr ""
+
+#: includes/class-invoice.php:76
+msgid "Total"
+msgstr ""
+
+#: includes/class-invoice.php:77
+msgid "SKU"
+msgstr ""
+
+#: includes/class-invoice.php:78
+msgid "Payment method"
+msgstr ""
+
+#: includes/class-invoice.php:79
+msgid "Note"
+msgstr ""
+
+#: includes/class-invoice.php:80
+msgid "Print or save as PDF"
+msgstr ""
+
+#: includes/class-plugin.php:65
+msgid "Settings"
+msgstr ""
+
+#: includes/class-plugin.php:83
+msgid "Invoice Stylist for WooCommerce needs WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-settings.php:40
+msgid "Classic"
+msgstr ""
+
+#: includes/class-settings.php:41
+msgid "Modern"
+msgstr ""
+
+#: includes/class-settings.php:62
+#: includes/class-settings.php:77
+msgid "Name"
+msgstr ""
+
+#: includes/class-settings.php:63
+#: includes/class-settings.php:78
+msgid "Company"
+msgstr ""
+
+#: includes/class-settings.php:81
+msgid "Shipping method"
+msgstr ""
