@@ -1,0 +1,67 @@
+/**
+ * Invoice Stylist for WooCommerce: settings screen.
+ */
+
+.invoice-stylist-settings__intro {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+	max-width: 900px;
+}
+
+.invoice-stylist-templates {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+}
+
+.invoice-stylist-template {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.5rem;
+	padding: 0.75rem;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	cursor: pointer;
+}
+
+.invoice-stylist-template:has(input:checked) {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.invoice-stylist-template img {
+	display: block;
+	border: 1px solid #f0f0f1;
+}
+
+.invoice-stylist-template__name {
+	font-weight: 600;
+}
+
+.invoice-stylist-image {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.invoice-stylist-image__preview {
+	max-width: 160px;
+	max-height: 80px;
+	padding: 4px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.invoice-stylist-image .description {
+	flex-basis: 100%;
+	margin: 0;
+}
+
+.form-table td fieldset .invoice-stylist-choice {
+	padding-right: 1.25rem;
+}
